@@ -23,8 +23,20 @@ request. Tests must not use the network or the real KiCad configuration.
 | `src/kicad.rs` | KiCad table detection, registration and backups |
 | `src/config.rs` | Settings, destinations, `libraries.xml` / `settings.xml` |
 | `src/watcher.rs` | Folder watcher |
-| `src/gui.rs`, `src/gui/` | egui application |
+| `src/library.rs` | Reads back the parts in a library folder |
+| `src/gui.rs` | GUI state, background threads, shortcuts, window layout |
+| `src/gui/theme.rs` | Palette (dark/light), fonts, icons, egui style |
+| `src/gui/widgets.rs` | Buttons, tabs, chips, cards, skeletons, progress ring, toasts |
+| `src/gui/*_view.rs`, `chrome.rs` | The screens, the top and status bars |
 | `src/footprint.rs`, `src/preview.rs` | Footprint drawing and preview images |
+
+## Look and feel
+
+Colors come from the palette in `src/gui/theme.rs`; never hard-code a color in a
+screen, read `p()` so both themes keep working. Use the widgets in
+`src/gui/widgets.rs` instead of raw egui buttons so hover animation and sizing
+stay consistent. Fonts and icons are subsets embedded from `assets/fonts`
+(`assets/fonts/README.md` explains how to add an icon).
 
 ## Branding assets
 
