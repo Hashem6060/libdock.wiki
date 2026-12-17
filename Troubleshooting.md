@@ -7,12 +7,29 @@ API. If the site changes its markup or access rules, search or download can
 break until libdock is updated.
 
 - Check that you can open https://componentsearchengine.com in a browser.
-- Check that `curl` runs from a terminal (`curl --version`). libdock calls the
-  system `curl` for every request.
-- If a download is refused (HTTP 403), try again later; the site's protection
-  can block repeated requests.
+- libdock needs Microsoft Edge, Google Chrome or Chromium. If none is found it
+  says so; install one or set `LIBDOCK_BROWSER` to its executable.
+- The first request starts the browser and can take a few seconds. If the site
+  shows a check a person must complete, a browser window opens: finish the check
+  there and libdock carries on.
+- If a download is refused (HTTP 403) or the browser check is never completed,
+  try again later; the site's protection can block repeated requests.
 - Open the **Activity log** in the GUI, or run the same command with `--json`,
   and include the message in a bug report.
+
+## "The site only serves model downloads to signed-in accounts"
+
+Models can be downloaded only with a Component Search Engine account. Enter your
+email and password in **Settings → Account** (use **Test sign-in** to check
+them), or set `LIBDOCK_EMAIL` and `LIBDOCK_PASSWORD` for the command line.
+
+## The update did not install
+
+The update replaces `libdock.exe` itself, so the folder must be writable and the
+program must have been started from it. If it fails, download the installer or
+archive from the
+[Releases page](https://github.com/Hashem6060/libdock/releases) instead. Turn the
+startup check off in **Settings → Updates** if you do not want it.
 
 ## "model request" parts have nothing to download
 

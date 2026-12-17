@@ -25,13 +25,24 @@ Other sections:
 
 - **Downloads**: folder for downloaded ZIPs, whether to keep the ZIP, replace
   existing parts, or *download only* (skip the KiCad import).
-- **Account** (optional): email and password. Downloads work without an
-  account. The password is kept in memory for the session only.
+- **Account**: your free Component Search Engine email and password, needed to
+  download models (searching works without them). **Test sign-in** checks them.
+  The email is saved with the settings; the password is kept in memory for the
+  session only.
+- **Updates**: whether libdock looks for a new version at startup, a **Check
+  now** button and the installed version.
 - **Appearance and tools**: theme, list or grid results, the shortcut list and
   the folder watcher.
 
 Changes apply at once. A bar shows *Unsaved changes* with **Save settings**
 and **Revert**. The theme and the list/grid choice are saved with the rest.
+
+## Updates
+
+When a newer release exists, a notice appears under the top bar: **Update now**
+(Windows) downloads and installs it and then offers **Restart now**; **What's
+new** opens the release page; **Later** hides the notice. On Linux and macOS the
+button opens the release page instead.
 
 ## Find and import a part
 

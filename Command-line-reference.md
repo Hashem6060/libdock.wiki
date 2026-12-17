@@ -17,7 +17,7 @@ watcher.
 | `--limit <N>` | Maximum results shown (default 20). |
 | `--manufacturer <NAME>` | Only this manufacturer (names appear in the JSON output). |
 | `--part <REF>` | Show part metadata and the catalogue's part ID. |
-| `--download <REF>` | Download the model ZIP and import it into KiCad. |
+| `--download <REF>` | Download the model ZIP and import it into KiCad (needs an account: see below). |
 | `--no-import` | With `--download`, save the ZIP only. |
 | `--json` | Machine-readable output. |
 
@@ -34,6 +34,13 @@ results) per query; narrow with `--manufacturer` or a longer term.
 | `--register` | List the library in KiCad's tables after importing. Opt-in on the command line. |
 | `--overwrite` | Replace parts that already exist. |
 | `--downloads-dir <DIR>` | Folder for downloaded ZIPs and the one the watcher monitors. |
+
+## Updates
+
+| Option | Meaning |
+| --- | --- |
+| `--check-update` | Check GitHub for a newer release and show what is new. |
+| `--update` | Install the newest release (Windows). Elsewhere it shows the download page. |
 
 ## Settings and modes
 
@@ -53,7 +60,8 @@ results) per query; narrow with `--manufacturer` or a longer term.
 | --- | --- |
 | `LIBDOCK_BASE_URL` | Alternative site address (must start with `http`). |
 | `LIBDOCK_MAX_DOWNLOAD_MB` | Raise or lower the maximum accepted download size. |
-| `LIBDOCK_EMAIL`, `LIBDOCK_PASSWORD` | Optional sign-in. If the site's sign-in is offline the download carries on without it. |
+| `LIBDOCK_EMAIL`, `LIBDOCK_PASSWORD` | Sign-in for `--download`; the site serves model downloads only to signed-in accounts. |
+| `LIBDOCK_BROWSER` | Path of the Chromium-based browser (Edge, Chrome, Chromium) to use for website requests. |
 
 ## Examples
 
